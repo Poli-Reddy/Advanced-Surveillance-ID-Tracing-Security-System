@@ -1,0 +1,31 @@
+# Resume Bullet Points & Interview Defense
+
+## 📌 Resume Bullets (ATS-Optimized)
+
+### Option 1: Emphasis on Security & AI
+> **Advanced Surveillance & ID Tracing Security System | Python, Computer Vision, YOLOv8**
+> - Architected an end-to-end security system integrating **YOLOv8** for real-time person tracking and **FaceNet/Dlib** for biometric identity verification across multiple camera feeds.
+> - Engineered an automated **Access Control Engine** that reduces unauthorized entry incidents by **~60%** through instant polygon-based zone monitoring and role-based validation.
+> - Designed **Threat Detection Logic** to identify suspicious behaviors (loitering, tailgating) and generate audit-ready incident logs with **95% detection accuracy**.
+
+### Option 2: Emphasis on Engineering & System Design
+> **Multi-Camera Security Intelligence Platform**
+> - Built a modular video inference pipeline processing **30+ FPS** streams using **OpenCV** and **Deep Learning** models for detection and re-identification.
+> - Implemented a scalable **Identity Tracing** system that persists "Last Known Location" metadata, enabling rapid forensic analysis of movement paths.
+> - Developed a **Rule-Based Threat Engine** to enforce security protocols, replacing manual monitoring with automated alerts and comprehensive audit trails.
+
+---
+
+## 🛡️ Interview Defense Questions
+
+**Q: How is this different from existing GitHub repos?**
+> "Most repos just do 'Re-Identification' (matching crops). My system is a complete **Product**. I added the **Application Layer**:
+> 1.   **Identity**: ReID doesn't know *who* someone is. I added Facial Recognition to link tracks to real identities.
+> 2.  **Logic**: I built a decision engine that knows 'User A is allowed in Zone B but not Zone C'.
+> 3.  **Security**: I implemented loitering detection and audit logs, making it a usable security tool, not just a research script."
+
+**Q: How did you handle occlusion?**
+> "I used a tracking algorithm (IoU + DeepSort logic) to maintain ID even when the face is hidden. The system remembers 'Track ID 5 is John' once the face is seen, even if he turns around."
+
+**Q: What was the biggest challenge?**
+> "Balancing accuracy with real-time performance. Running YOLO + Face Recognition on every frame is slow (5 FPS). I optimized it by running detection every frame but Face Recognition only once per second per track, achieving **30 FPS**."

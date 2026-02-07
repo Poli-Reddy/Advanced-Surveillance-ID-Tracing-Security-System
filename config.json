@@ -1,0 +1,47 @@
+{
+    "system": {
+        "video_source": 0,
+        "model_path": "yolov8n.pt",
+        "show_view": true,
+        "log_dir": "data/logs"
+    },
+    "face_recognition": {
+        "enabled": true,
+        "db_path": "data/authorized_users.json",
+        "tolerance": 0.6,
+        "process_every_n_frames": 5
+    },
+    "access_control": {
+        "zones": [
+            {
+                "id": "restricted_zone_1",
+                "name": "Server Room",
+                "polygon": [
+                    [
+                        0.6,
+                        0.0
+                    ],
+                    [
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        1.0,
+                        1.0
+                    ],
+                    [
+                        0.6,
+                        1.0
+                    ]
+                ],
+                "authorized_roles": [
+                    "admin"
+                ]
+            }
+        ]
+    },
+    "threat_detection": {
+        "loiter_threshold": 5.0,
+        "cleanup_interval": 10.0
+    }
+}

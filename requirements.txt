@@ -1,0 +1,13 @@
+torch
+torchvision
+pytorch-lightning
+tensorboard
+joblib
+numpy
+matplotlib
+future
+ultralytics
+face_recognition
+opencv-python
+pandas
+scipy
