@@ -95,8 +95,6 @@ python inference.py
 
 ---
 
-## License
-MIT License.
 
 ## Acknowledgements
 - **YOLOv8** by Ultralytics for detection.
